@@ -1,0 +1,127 @@
+{
+  "projectType": "saas",
+  "projectName": "Repolyze",
+  "projectDescription": "AI-powered GitHub repository analyzer that provides instant insights on code quality, security, architecture, and actionable recommendations.",
+  "theme": "palm",
+  "primaryColor": "#6366f1",
+  "lightColor": "#818cf8",
+  "darkColor": "#4f46e5",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/analysis",
+              "features/ai-insights",
+              "features/architecture-diagrams",
+              "features/export-sharing"
+            ]
+          },
+          {
+            "group": "User Guide",
+            "pages": [
+              "guides/analyzing-repositories",
+              "guides/branch-analysis",
+              "guides/understanding-scores",
+              "guides/export-formats"
+            ]
+          },
+          {
+            "group": "Platform",
+            "pages": [
+              "platform/authentication",
+              "platform/pricing-tiers",
+              "platform/rate-limits"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "api/introduction",
+              "api/authentication"
+            ]
+          },
+          {
+            "group": "Endpoints",
+            "pages": [
+              "api/analyze",
+              "api/branches"
+            ]
+          },
+          {
+            "group": "Response Types",
+            "pages": [
+              "api/types/analysis-result",
+              "api/types/scores-insights"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Development",
+        "groups": [
+          {
+            "group": "Setup",
+            "pages": [
+              "development/environment",
+              "development/configuration",
+              "development/database"
+            ]
+          },
+          {
+            "group": "Architecture",
+            "pages": [
+              "development/project-structure",
+              "development/data-flow",
+              "development/components"
+            ]
+          },
+          {
+            "group": "Contributing",
+            "pages": [
+              "contributing/getting-started",
+              "contributing/guidelines",
+              "contributing/code-of-conduct"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "AI-powered repository analysis with comprehensive health scoring",
+    "Real-time code quality, security, and architecture insights",
+    "Interactive visualizations with Mermaid diagrams and dependency graphs",
+    "Multi-format export (PDF, Markdown, share cards)",
+    "Branch-specific analysis and comparison",
+    "Authentication with GitHub/Google OAuth",
+    "Tiered subscription plans with Polar",
+    "Automated refactoring suggestions and PR generation"
+  ],
+  "publicApiSurface": [
+    "POST /api/analyze - Analyze a GitHub repository",
+    "GET /api/branches - Fetch repository branches",
+    "POST /api/auth/signin - User authentication",
+    "POST /api/polar/sync - Sync subscription status",
+    "RepoAnalyzer component - Main UI orchestrator",
+    "useAnalysis hook - Analysis state management",
+    "PDF export utilities",
+    "Share card generation"
+  ]
+}
